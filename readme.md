@@ -79,6 +79,7 @@
 
 ## Pesquisa de Ideias
 - **[IdeaHunter](https://ideahunter.today/):** pesquisa com IA para encontrar ideias de app e micro-SaaS com sinais de demanda.
+- **[App Store Gap Report](https://hoanghoang290393.github.io/app-store-gap-report/):** 43.912 avaliações de 1–2★ de 575 apps mais rentáveis da App Store (EUA), agrupadas por tema e pontuadas para mostrar onde usuários já pagam e continuam insatisfeitos. Prévia gratuita.
 
 ## Marketing
 - **MailerLite:** e-mail marketing acessível.  
