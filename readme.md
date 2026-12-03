@@ -36,6 +36,7 @@
 - **[AbacatePay](https://www.abacatepay.com/) 🥑:** gateway brasileiro para receber em BRL, focado em baixo custo.  
 - **[Stripe](https://stripe.com/en-br):** Padrão global de billing e pagamentos online.  
 - **[Kiwify](https://kiwify.com.br/):** plataforma de vendas com checkout próprio e gestão de pagamentos, sem exigir CNPJ para começar.
+- **[LLCformation.cc](https://llcformation.cc/pt/abrir-llc-nos-eua):** comparador gratuito com as taxas oficiais de todos os estados americanos, agente registrado, EIN sem SSN e Form 5472 para quem abre LLC ou C-corp nos EUA morando no Brasil.
 
 ## Segurança
 - **OWASP ZAP:** scanner de vulnerabilidades open source.  
