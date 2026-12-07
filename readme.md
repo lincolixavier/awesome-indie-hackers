@@ -36,6 +36,7 @@
 - **[AbacatePay](https://www.abacatepay.com/) 🥑:** gateway brasileiro para receber em BRL, focado em baixo custo.  
 - **[Stripe](https://stripe.com/en-br):** Padrão global de billing e pagamentos online.  
 - **[Kiwify](https://kiwify.com.br/):** plataforma de vendas com checkout próprio e gestão de pagamentos, sem exigir CNPJ para começar.
+- **[Pocketsflow](https://www.pocketsflow.com/pt):** venda produtos digitais, assinaturas e licenças de software com impostos cuidados e saques em 160+ países; sem mensalidade.  
 
 ## Segurança
 - **OWASP ZAP:** scanner de vulnerabilidades open source.  
