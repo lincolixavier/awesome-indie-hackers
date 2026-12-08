@@ -72,6 +72,7 @@
 - **GA4:** Analytics gratuito do Google
 - **Plausible:** analytics simples e sem cookies.  
 - **Simple Analytics:** analytics que prioriza a privacidade..  
+- **[Highseat](https://highseat.com/):** Analytics sem cookies que mostra a receita por página, origem e país.  
 
 ## Métricas de Produto
 - **PostHog:** analytics de produto e eventos.  
