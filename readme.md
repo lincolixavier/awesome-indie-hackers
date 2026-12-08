@@ -36,6 +36,8 @@
 - **[AbacatePay](https://www.abacatepay.com/) 🥑:** gateway brasileiro para receber em BRL, focado em baixo custo.  
 - **[Stripe](https://stripe.com/en-br):** Padrão global de billing e pagamentos online.  
 - **[Kiwify](https://kiwify.com.br/):** plataforma de vendas com checkout próprio e gestão de pagamentos, sem exigir CNPJ para começar.
+- **[Selfirm Platform Fee Calculator](https://www.selfirm.com/tools/platform-fee-calculator/):** calculadora gratuita no navegador para comparar taxas e valor líquido entre Stripe, PayPal, Paddle, Lemon Squeezy e Shopify Payments.
+- **[Selfirm Statement to Excel](https://www.selfirm.com/tools/statement-converter/):** conversor gratuito e sem cadastro para transformar extratos bancários, cartões e plataformas (PDF, CSV, OFX/QFX) em planilhas Excel.
 
 ## Segurança
 - **OWASP ZAP:** scanner de vulnerabilidades open source.  
