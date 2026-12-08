@@ -36,6 +36,7 @@
 - **[AbacatePay](https://www.abacatepay.com/) 🥑:** gateway brasileiro para receber em BRL, focado em baixo custo.  
 - **[Stripe](https://stripe.com/en-br):** Padrão global de billing e pagamentos online.  
 - **[Kiwify](https://kiwify.com.br/):** plataforma de vendas com checkout próprio e gestão de pagamentos, sem exigir CNPJ para começar.
+- **[IMBA Wallet](https://imbawallet.com/):** cartões virtuais Visa/Mastercard recarregáveis com USDT (Apple Pay/Google Pay), travel eSIM para 150+ países e API Ed25519/MCP para pagamentos globais de SaaS e agentes de IA.
 
 ## Segurança
 - **OWASP ZAP:** scanner de vulnerabilidades open source.  
