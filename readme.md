@@ -56,6 +56,7 @@
 ## APIs & Serviços
 - **Twilio:** SMS/WhatsApp e voz.  
 - **Algolia:** busca instantânea hospedada.  
+- **[Hemmingway Cloud](https://cloud.hemmingway.io/):** API compatível com OpenAI para inferência de alta velocidade (`qwen4-35b`, contexto de 1M tokens) e escrita natural (`hemmingway-1.5`), com créditos iniciais para testes.
 
 ## Observabilidade
 - **Sentry:** captura de erros em produção.
