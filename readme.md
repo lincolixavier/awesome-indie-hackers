@@ -18,6 +18,7 @@
 - **Nuxt:** framework Vue.js para SSR/SSG focado em DX.
 - **[Tweakcn](https://tweakcn.com/):** Dezenas de temas prontos com shadcn/ui.
 - **[Codex Theme Builder](https://codextheme.tools):** Construtor gratuito de temas para o OpenAI Codex, com preview ao vivo e exportacao de CSS tokens.
+- **[Verre](https://github.com/EveningStudy/verre):** Cliente leve (~14 MB) open source (MIT) em Rust + Tauri 2 para rodar 22 CLIs oficiais de agentes de programação (Claude Code, Codex, Gemini CLI, DeepSeek, OpenCode) em uma janela sem Electron, sem injeção de prompts/MCP e com aprovações remotas pelo celular via Tailscale.
 - **TanStack (Query, Router, Table):** utilitários de estado, cache e tabelas.
 - **Nuqs:** gerenciamento de estado via URL queries no React/Next.
 - **Figma:** padrão para protótipos de UI.
