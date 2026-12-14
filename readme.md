@@ -43,6 +43,7 @@
 - **SecurityHeaders.com:** valida headers HTTP.  
 - **Snyk:** detecta falhas em dependências.
 - **[Cloudflare Turnstile](https://www.cloudflare.com/pt-br/application-services/products/turnstile/):** ferramenta de verificação para substituir CAPTCHAs.
+- **[TrustCaptcha](https://www.trustcomponent.com/en/products/captcha):** CAPTCHA hospedado com prova de trabalho, sem desafios visuais, para proteger formulários e páginas de login.
 
 ## Autenticação
 - **Clerk:** auth SaaS com UI pronta.  
