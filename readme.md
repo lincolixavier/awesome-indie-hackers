@@ -43,6 +43,7 @@
 - **SecurityHeaders.com:** valida headers HTTP.  
 - **Snyk:** detecta falhas em dependências.
 - **[Cloudflare Turnstile](https://www.cloudflare.com/pt-br/application-services/products/turnstile/):** ferramenta de verificação para substituir CAPTCHAs.
+- **[Soloknuckle](https://github.com/z99wE/soloknuckle):** gate local de higiene para agentes de IA/CI (segredos, comandos arriscados, lint/typecheck/tests, MCP), sem API key.
 
 ## Autenticação
 - **Clerk:** auth SaaS com UI pronta.  
