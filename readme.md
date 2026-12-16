@@ -56,6 +56,7 @@
 ## APIs & Serviços
 - **Twilio:** SMS/WhatsApp e voz.  
 - **Algolia:** busca instantânea hospedada.  
+- **[Health Vietnam](https://github.com/healthvietnam/healthvietnam.com):** servidor MCP remoto gratuito sem autenticação (`https://healthvietnam.com/mcp`), 5 skills para agentes e calculadoras clínicas/nutricionais baseadas em critérios da OMS Ásia-Pacífico.  
 
 ## Observabilidade
 - **Sentry:** captura de erros em produção.
