@@ -53,6 +53,8 @@
 - **[Loops.so](http://loops.so/):** e-mails (Marketing/Campanhas/Transacionais) focado em saas.  
 - **[Resend](http://resend.com/):** e-mails transacionais.
 
+- **[FairValid](https://fairvalid.com/):** verificação de e-mails pela web, API REST e MCP hospedado, com cadastro, créditos gratuitos mensais compartilhados e uso adicional pago.
+
 ## APIs & Serviços
 - **Twilio:** SMS/WhatsApp e voz.  
 - **Algolia:** busca instantânea hospedada.  
