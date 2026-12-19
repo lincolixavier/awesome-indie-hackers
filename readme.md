@@ -76,6 +76,7 @@
 ## Métricas de Produto
 - **PostHog:** analytics de produto e eventos.  
 - **Clarity:** mapas de calor e gravações de sessões gratuitos.  
+- **[IAP Break-Even](https://dot1226.github.io/iap-break-even/economics/):** calculadora de código aberto para estimar o prazo de retorno e o capital necessário até o repasse das lojas de aplicativos.
 
 ## Pesquisa de Ideias
 - **[IdeaHunter](https://ideahunter.today/):** pesquisa com IA para encontrar ideias de app e micro-SaaS com sinais de demanda.
