@@ -18,6 +18,7 @@
 - **Nuxt:** framework Vue.js para SSR/SSG focado em DX.
 - **[Tweakcn](https://tweakcn.com/):** Dezenas de temas prontos com shadcn/ui.
 - **[Codex Theme Builder](https://codextheme.tools):** Construtor gratuito de temas para o OpenAI Codex, com preview ao vivo e exportacao de CSS tokens.
+- **[IAP Screenshot Check](https://iapscreenshot.com/):** Verificador gratuito no navegador (sem cadastro) de dimensões, formato PNG/JPEG e transparência para screenshots de revisão de In-App Purchase na App Store Connect.
 - **TanStack (Query, Router, Table):** utilitários de estado, cache e tabelas.
 - **Nuqs:** gerenciamento de estado via URL queries no React/Next.
 - **Figma:** padrão para protótipos de UI.
