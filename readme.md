@@ -80,6 +80,8 @@
 ## Pesquisa de Ideias
 - **[IdeaHunter](https://ideahunter.today/):** pesquisa com IA para encontrar ideias de app e micro-SaaS com sinais de demanda.
 
+- **[Complaint Radar](https://mytab0r.github.io/complaint-radar/):** dores dos usuários extraídas de 2.155 avaliações 1–2★ da App Store em 3 nichos (23 apps, 28 temas). Amostras HTML/PDF grátis, relatório completo US$29.
+
 ## Marketing
 - **MailerLite:** e-mail marketing acessível.  
 - **Loops.so:** automação de e-mails focada em SaaS.  
