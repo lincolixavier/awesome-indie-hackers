@@ -25,6 +25,7 @@
 - **[Undraw](https://undraw.co/):** Ilustrações gratuitas em SVG.
 - **[Dribbble](https://dribbble.com/)** Inspiração pra UI/UX.
 - **[Sveltekit](https://svelte.dev/docs/kit/introduction)**: framework moderno para web, SSR/SSG e API.
+- **[AppScreenshots](https://appscreenshots.net/):** gerador de screenshots para App Store e Google Play no navegador, com mockups de dispositivos iOS e Android e exportacao em PNG.
 
 ## Internacionalização & Conteúdo
 - **Localize:** plataforma SaaS para tradução e i18n.
