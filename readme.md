@@ -56,6 +56,7 @@
 ## APIs & Serviços
 - **Twilio:** SMS/WhatsApp e voz.  
 - **Algolia:** busca instantânea hospedada.  
+- **[ai-panel](https://github.com/ai-dashboad/ai-panel):** MIT-licensed, self-hosted AI API gateway / token relay in Go (Kratos) + React, with OpenAI and Anthropic compatibility, key-pool failover, RPM/TPM rate limits, and prepaid usage billing.  
 
 ## Observabilidade
 - **Sentry:** captura de erros em produção.
