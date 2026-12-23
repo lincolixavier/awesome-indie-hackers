@@ -86,6 +86,7 @@
 - **Beehiiv:** newsletters com foco em criadores.  
 - **Crisp:** chat de suporte no site.  
 - **[Curso de Marketing pra Devs](https://go.hotmart.com/V84728655X):** Feito pela Danki Code.  
+- **[Stepthrough](https://ynteractive.com/content/ai-tools/submit):** diretório gratuito de ferramentas de IA para divulgar seu SaaS, com link dofollow e API de envio para agentes.  
 
 ## Comunidade & Suporte
 - **Docusaurus:** documentação estilo docs.dev.  
