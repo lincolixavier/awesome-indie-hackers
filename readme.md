@@ -79,6 +79,7 @@
 
 ## Pesquisa de Ideias
 - **[IdeaHunter](https://ideahunter.today/):** pesquisa com IA para encontrar ideias de app e micro-SaaS com sinais de demanda.
+- **[RedCopilot](https://redcopilot.certifiedkarma.com/):** chat com IA sobre dados recentes do Reddit para ver o que as pessoas discutem num nicho, os posts em alta de cada subreddit e as conversas por palavra-chave.
 
 ## Marketing
 - **MailerLite:** e-mail marketing acessível.  
