@@ -36,6 +36,7 @@
 - **[AbacatePay](https://www.abacatepay.com/) 🥑:** gateway brasileiro para receber em BRL, focado em baixo custo.  
 - **[Stripe](https://stripe.com/en-br):** Padrão global de billing e pagamentos online.  
 - **[Kiwify](https://kiwify.com.br/):** plataforma de vendas com checkout próprio e gestão de pagamentos, sem exigir CNPJ para começar.
+- **[Plandalf](https://plandalf.com):** checkout com a sua marca dentro do site que você já tem, com order bumps, upsells e parcelamento. As vendas vão para a sua própria conta Stripe. Grátis nos primeiros US$ 2 mil em vendas, depois a partir de US$ 25/mês.
 
 ## Segurança
 - **OWASP ZAP:** scanner de vulnerabilidades open source.  
