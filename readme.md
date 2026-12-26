@@ -76,6 +76,7 @@
 ## Métricas de Produto
 - **PostHog:** analytics de produto e eventos.  
 - **Clarity:** mapas de calor e gravações de sessões gratuitos.  
+- **[Tieronomy](https://tieronomy.pages.dev/tools/):** calculadoras gratuitas de precificação e margem para SaaS e IA — custo de tokens, LTV:CAC, comparação de 3 planos, churn/NRR e preços de créditos de IA. Sem cadastro, tudo roda no navegador.  
 
 ## Pesquisa de Ideias
 - **[IdeaHunter](https://ideahunter.today/):** pesquisa com IA para encontrar ideias de app e micro-SaaS com sinais de demanda.
