@@ -52,6 +52,7 @@
 ## Emails
 - **[Loops.so](http://loops.so/):** e-mails (Marketing/Campanhas/Transacionais) focado em saas.  
 - **[Resend](http://resend.com/):** e-mails transacionais.
+- **[Outreach2day](https://outreach2day.com):** caixas de e-mail para prospecção (cold email), com aquecimento e sequências de e-mail e LinkedIn.
 
 ## APIs & Serviços
 - **Twilio:** SMS/WhatsApp e voz.  
