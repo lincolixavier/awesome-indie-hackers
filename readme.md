@@ -97,6 +97,7 @@
 
 ## Gestão de Projetos & Tarefas
 - **[Jira](https://www.atlassian.com/software/jira):** rastreamento de issues e metodologias ágeis (Scrum/Kanban) com versão gratuita disponível.
+- **[CapRounds](https://caprounds.com/):** coleta comentários de clientes diretamente nas páginas do site e organiza as revisões por rodada. O plano gratuito inclui um projeto.
 
 Vou continuar adicionando outras ferramentas.
 
