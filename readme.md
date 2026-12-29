@@ -56,6 +56,7 @@
 ## APIs & Serviços
 - **Twilio:** SMS/WhatsApp e voz.  
 - **Algolia:** busca instantânea hospedada.  
+- **[TranscriptFeed](https://transcriptfeed.com):** API REST e servidor MCP hospedado para transcrições do YouTube, chunks para RAG, lotes síncronos (até 100 vídeos) e RSS (100 créditos de teste).  
 
 ## Observabilidade
 - **Sentry:** captura de erros em produção.
