@@ -92,6 +92,7 @@
 - **Mintlify:** docs SaaS com design pronto.  
 - **Circle:** plataforma completa para comunidades.  
 - **Discord:** comunidade em tempo real.  
+- **[Alook](https://alook.ai/discord-alternative):** Alook (alook.ai) — chat de equipe e comunidade open-source (Apache-2.0) para times, clientes e agentes de IA locais (Claude Code, Codex, OpenCode), gratuito sem cobrança por assento.
 - **Discourse:** fórum open source.
 - **Docsify:** ferramenta leve para criar sites de documentação a partir de arquivos Markdown.
 
