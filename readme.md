@@ -107,3 +107,4 @@ Vou continuar adicionando outras ferramentas.
 
 Aproveita e conheça o starter Kit pro seu SaaS: [Arki](https://www.usearki.dev?utm_source=github)
 - [TaleForge](https://www.tale-forge.com) - Free creative writing platform with book, manga, and screenplay editors. Built-in marketplace for selling stories.
+- [RankInPublic](https://rankinpublic.xyz) - Free SaaS & AI launch directory (DR 55) with instant zero-auth REST API and Streamable HTTP MCP (`https://rankinpublic.xyz/api/mcp`) + free permanent dofollow backlink.
