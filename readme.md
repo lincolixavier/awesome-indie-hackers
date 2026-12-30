@@ -56,6 +56,7 @@
 ## APIs & Serviços
 - **Twilio:** SMS/WhatsApp e voz.  
 - **Algolia:** busca instantânea hospedada.  
+- **[WareRushAI](https://warerushai.com):** plataforma europeia de gestão omnichannel para e-commerce e atacado B2B com plano gratuito (0% de comissão sobre GMV), sincronização em tempo real de estoque e preços, 60+ transportadoras e servidor MCP oficial (OAuth 2.1).
 
 ## Observabilidade
 - **Sentry:** captura de erros em produção.
