@@ -85,6 +85,7 @@
 - **Loops.so:** automação de e-mails focada em SaaS.  
 - **Beehiiv:** newsletters com foco em criadores.  
 - **Crisp:** chat de suporte no site.  
+- **[Verpeak](https://verpeak.com/tools/ai-bots-checker):** ferramentas gratuitas (sem cadastro) para auditar acesso de 42 crawlers de IA, validar JSON-LD e gerar `llms.txt`, além de monitoramento de visibilidade e citações (GEO) em 10 motores de IA.
 - **[Curso de Marketing pra Devs](https://go.hotmart.com/V84728655X):** Feito pela Danki Code.  
 
 ## Comunidade & Suporte
