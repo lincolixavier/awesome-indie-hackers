@@ -35,6 +35,7 @@
 ## Pagamentos 
 - **[AbacatePay](https://www.abacatepay.com/) 🥑:** gateway brasileiro para receber em BRL, focado em baixo custo.  
 - **[Stripe](https://stripe.com/en-br):** Padrão global de billing e pagamentos online.  
+- **[ChargebackDesk](https://thechargebackdesk.com):** construtor gratuito de respostas a contestações (chargebacks) no Stripe e biblioteca gratuita de códigos de motivo Visa/Mastercard/Amex/Stripe, com envio revisado pelo site.  
 - **[Kiwify](https://kiwify.com.br/):** plataforma de vendas com checkout próprio e gestão de pagamentos, sem exigir CNPJ para começar.
 
 ## Segurança
