@@ -36,6 +36,8 @@
 - **[AbacatePay](https://www.abacatepay.com/) 🥑:** gateway brasileiro para receber em BRL, focado em baixo custo.  
 - **[Stripe](https://stripe.com/en-br):** Padrão global de billing e pagamentos online.  
 - **[Kiwify](https://kiwify.com.br/):** plataforma de vendas com checkout próprio e gestão de pagamentos, sem exigir CNPJ para começar.
+- **[Amazon EU & UK VAT Invoice Auditor](https://amazon-vat.metamirror.club/):** extensão Chrome (`v1.1.4`) e kit CLI/CSV local-first para auditoria e conciliação de faturas VAT (EU OSS/IOSS, UK PVA, EPR/CBAM) sem envio de dados para nuvem. ([Chrome Web Store](https://chromewebstore.google.com/detail/ligpmhcimochonjakjcbgohdoojckjgg) · [73 assets](https://github.com/ldc861117/amazon-vat-auditor-site/releases/tag/v1.1.4))
+- **[Coupang Settlement & KR VAT Reconciler](https://coupang.metamirror.club/):** extensão Chrome (`v1.3.2`) e kit CLI/CSV local-first para conciliação de repasses Coupang e apuração de VAT coreano (HomeTax, Zero-Rate FX, PG fees). ([Chrome Web Store](https://chromewebstore.google.com/detail/ogakjogenpophdfifgppijpebigeoinb) · [73 assets](https://github.com/ldc861117/coupang-reconciler-site/releases/tag/v1.3.2))
 
 ## Segurança
 - **OWASP ZAP:** scanner de vulnerabilidades open source.  
