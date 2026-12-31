@@ -79,6 +79,7 @@
 
 ## Pesquisa de Ideias
 - **[IdeaHunter](https://ideahunter.today/):** pesquisa com IA para encontrar ideias de app e micro-SaaS com sinais de demanda.
+- **[Altworthy](https://altworthy.com/):** encontre alternativas a produtos das grandes empresas de tecnologia e compare preços, licenças e quem controla cada serviço.
 
 ## Marketing
 - **MailerLite:** e-mail marketing acessível.  
